@@ -15,12 +15,12 @@ export function AuthForm() {
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     signIn({ name: (user || "PLAYER1").toUpperCase().slice(0, 10) });
-    router.push("/");
+    router.push("/juegos");
   };
 
   const guest = () => {
     signOut();
-    router.push("/");
+    router.push("/juegos");
   };
 
   return (
