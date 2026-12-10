@@ -1,6 +1,6 @@
 # SPEC 01 — MVP visual de Arcade Vault (todas las pantallas)
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** ninguna
 > **Fecha:** 2026-12-10
 > **Objetivo:** Portar a Next.js (App Router) las cinco pantallas del prototipo de `resources/templates/` (biblioteca, detalle, reproductor simulado, salón de la fama y auth) con su aspecto original y sin implementar ningún juego.
