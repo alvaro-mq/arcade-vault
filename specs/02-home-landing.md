@@ -16,7 +16,7 @@ La SPEC 01 dejó la biblioteca en `/`. El diseño de `home-about/` trae una land
 - Nueva página `app/page.tsx` con los 7 bloques de `home.jsx`: hero con siluetas flotantes, "¿POR QUÉ ARCADE VAULT?", "JUEGOS DISPONIBLES AHORA", estadísticas, "ACTIVIDAD EN VIVO", "PRECIOS" (con FAQ) y CTA final.
 - Mover la biblioteca de `/` a `/juegos` (`app/juegos/page.tsx`), reutilizando `components/library.tsx` sin cambios de comportamiento.
 - Nav: añadir el enlace "Inicio" (desktop y panel móvil). "Biblioteca" pasa a `/juegos`. El logo lleva a `/`.
-- Actualizar enlaces de la SPEC 01: post-login, JUGAR COMO INVITADO, VOLVER AL VAULT (reproductor, detalle, salón) y JUGAR DE NUEVO van a `/juegos`. El logo, "Inicio" y el botón de `not-found.tsx` siguen apuntando a `/`.
+- Actualizar enlaces de la SPEC 01: post-login, JUGAR COMO INVITADO, VOLVER AL VAULT (reproductor, detalle) y VOLVER A LA BIBLIOTECA (salón) van a `/juegos`. JUGAR DE NUEVO sigue siendo un reinicio, no un enlace. El logo, "Inicio" y el botón de `not-found.tsx` siguen apuntando a `/`.
 - Datos mock tipados del home en `lib/home.ts`.
 - Animación de aparición al hacer scroll (`.reveal` → `.in`) con `IntersectionObserver` en un componente cliente.
 - Portar a `app/globals.css` solo los bloques CSS nuevos de `resources/templates/home-about/styles.css`: `HOME PAGE` (líneas 930–1070) y `ACTIVITY` + `PRICING` (líneas 1621–1744 aprox.), más la utilidad `.fade-in` si falta.
@@ -83,8 +83,8 @@ Convenciones:
 - [ ] La nav muestra "Inicio" activo en `/`, "Biblioteca" activo en `/juegos`, `/juegos/*` y `/juegos/*/jugar`, y "Salón de la Fama" activo en `/salon`; nunca dos activos a la vez.
 - [ ] El logo lleva a `/`.
 - [ ] Tras iniciar sesión o pulsar JUGAR COMO INVITADO se llega a `/juegos`.
-- [ ] VOLVER AL VAULT (detalle, reproductor y salón) y JUGAR DE NUEVO llevan a `/juegos`; el botón de `not-found` lleva a `/`.
-- [ ] Los puntajes del home usan separador de miles `es-ES` (ej. `+184.220`, `312.840`).
+- [ ] VOLVER AL VAULT (detalle y reproductor) y VOLVER A LA BIBLIOTECA (salón) llevan a `/juegos`; el botón de `not-found` lleva a `/`. JUGAR DE NUEVO no navega: reinicia la partida, como en la SPEC 01.
+- [ ] Los puntajes del home usan `toLocaleString("es-ES")` (ej. `+184.220`, `312.840`); los de 4 cifras no llevan separador (`+7820`), como en la SPEC 01.
 - [ ] La barra de cada fila de TOP JUGADORES mide 100 %, 84 %, 68 %, 52 % y 36 %, y las 3 primeras filas llevan las clases `top1`, `top2` y `top3`.
 - [ ] En ancho < 768 px el home no genera scroll horizontal y el panel móvil de la nav incluye "Inicio".
 - [ ] `app/globals.css` no contiene reglas de `ABOUT PAGE` ni `GAMEPAD`, y las pantallas de la SPEC 01 se ven igual que antes.
