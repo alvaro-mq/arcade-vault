@@ -6,6 +6,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Arcade Vault: a platform to play games online and compete for the highest scores (README is in Spanish). The project follows Spec Driven Design (`/spec` and `/spec-impl` skills, installed via `npx skills@latest add Klerith/fernando-skills`; guidance: https://github.com/Klerith/fernando-skills).
 
+## Stack
+- **React 19.2.4**
+- **Tailwind CSS v4**
+- **Typescript**
+
+## Skills
+Usa siempr /frontend-design para diseniar la interfaz de usuario
+
+
 ## Commands
 
 Dependencies are not installed yet (`npm install` first). No test runner is configured.
