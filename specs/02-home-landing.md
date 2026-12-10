@@ -1,6 +1,6 @@
 # SPEC 02 — Home (landing page) de Arcade Vault
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-12-10
 > **Objetivo:** Portar a Next.js la landing del prototipo `resources/templates/home-about/home.jsx` como nueva página `/`, moviendo la biblioteca a `/juegos` y añadiendo "Inicio" a la nav.
